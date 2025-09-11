@@ -2,3 +2,8 @@
 __pycache__/
 .DS_Store
 *.ipynb_checkpoints/
+# Ignore CatBoost training logs
+catboost_info/
+*.tsv
+*.json
+*.tfevents
